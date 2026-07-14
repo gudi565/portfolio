@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Serein Chaleureuse (琦冉) — Oil paintings exploring emotional interiority through expressionist and surrealist approaches.">
+<meta name="author" content="Serein Chaleureuse">
+<meta property="og:title" content="Serein Chaleureuse — Portfolio">
+<meta property="og:description" content="Oil paintings at the intersection of expressionism and surrealism, exploring the inner landscapes of emotion and states of being.">
+<meta property="og:type" content="website">
+<title>Serein Chaleureuse — Portfolio</title>
+<style>
+  :root {
+    --bg: #faf8f5;
+    --text: #1a1a1a;
+    --text-secondary: #555;
+    --accent: #8b3a3a;
+    --border: #e0dcd5;
+    --card-bg: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+  .hero .name-zh {
+    font-size: 1.6rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.15em;
+  }
+  .hero .subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 480px;
+    font-style: italic;
+  }
+  .hero .scroll-hint {
+    margin-top: 4rem;
+    color: var(--accent);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* ── Nav ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(250,248,245,0.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav .inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    padding: 0.9rem 1.5rem;
+  }
+  nav a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--accent); }
+
+  /* ── Sections ── */
+  section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem;
+  }
+  section + section {
+    border-top: 1px solid var(--border);
+  }
+  section h2 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  /* ── Artist Statement / Bio ── */
+  .statement p, .bio p {
+    font-size: 1.05rem;
+    margin-bottom: 1.2rem;
+  }
+  .statement p.quote {
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--accent);
+    text-align: center;
+    padding: 1rem 0;
+  }
+  .bio .details {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 2;
+  }
+
+  /* ── Gallery ── */
+  .work-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+  }
+  .work-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .work-item img {
+    width: 100%;
+    height: auto;
+    max-height: 80vh;
+    object-fit: contain;
+    background: #eee;
+    border-radius: 2px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  }
+  .work-featured img {
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  }
+  .work-info {
+    margin-top: 1.2rem;
+    text-align: center;
+    max-width: 500px;
+  }
+  .work-info .work-title {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 0.3rem;
+  }
+  .work-info .work-details {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* ── Story ── */
+  .story p {
+    font-size: 1.05rem;
+    margin-bottom: 1.2rem;
+  }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+  }
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 600px) {
+    nav .inner { gap: 1.2rem; }
+    section { padding: 3rem 1rem; }
+    .hero { min-height: 90vh; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<div class="hero">
+  <h1>Serein Chaleureuse</h1>
+  <div class="name-zh">琦冉</div>
+  <p class="subtitle">
+    Oil paintings at the intersection of expressionism and surrealism —<br>
+    mapping the inner weather of emotion.
+  </p>
+  <div class="scroll-hint">↓</div>
+</div>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<nav>
+  <div class="inner">
+    <a href="#statement">Statement</a>
+    <a href="#works">Works</a>
+    <a href="#story">Story</a>
+    <a href="#bio">Bio</a>
+  </div>
+</nav>
+
+<!-- ═══════════════ ARTIST STATEMENT ═══════════════ -->
+<section id="statement">
+  <h2>Artist Statement</h2>
+  <div class="statement">
+    <p class="quote">
+      "I don't paint what I see. I paint what I feel."
+    </p>
+    <p>
+      My work emerges from an improvisational practice rooted in oil painting, shaped by the
+      expressive force of Expressionism and the psychological depth of Surrealism. I am not
+      interested in faithful representation of the visible world. What draws me to the canvas
+      is the invisible — the currents of emotion, the residue of memory, the states of being
+      that resist language.
+    </p>
+    <p>
+      Each painting begins without a fixed plan. I let the brush move before my mind can
+      catch up, responding to colour, gesture, and the surface itself. This instinctive
+      process allows images to surface from beneath conscious intention — fragments of
+      interior life that feel truer than any premeditated composition. The paintings become
+      records of a moment's emotional weather: a specific configuration of longing, quiet,
+      unease, or tenderness that existed at the intersection of pigment and time.
+    </p>
+    <p>
+      I work primarily in oil on both canvas and board, ranging from intimate 10 × 10 cm
+      pieces to large-scale works exceeding a metre. Scale matters to me not as spectacle
+      but as physical relationship — a small painting invites a private conversation, while
+      a large one surrounds the viewer in a space they must inhabit bodily. Across both,
+      my language remains consistent: layered, tactile surfaces; a palette that leans toward
+      warmth; figures and interiors that hover between the recognisable and the oneiric.
+    </p>
+    <p>
+      I think of my practice as building a visual diary of inner states — not to explain
+      them, but to give them form. Each work is a quiet argument that what we feel deserves
+      to take up space.
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════ SELECTED WORKS ═══════════════ -->
+<section id="works">
+  <h2>Selected Works</h2>
+  <div class="work-grid">
+
+    <!-- Work 0: Good to Love This World I — KEY WORK -->
+    <div class="work-item work-featured">
+      <img src="images/00-good-to-love-this-world-i.jpeg" alt="Good to Love This World I">
+      <div class="work-info">
+        <div class="work-title">Good to Love This World I (好想爱这个世界啊  其一)</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 30 × 30 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 1 -->
+    <div class="work-item">
+      <img src="images/01-good-to-love-this-world-ii.jpg" alt="Good to Love This World (II)">
+      <div class="work-info">
+        <div class="work-title">Good to Love This World II (好想爱这个世界啊  其二)</div>
+        <div class="work-details">
+          Oil on wood panel &nbsp;|&nbsp; 30 × 30 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 2 -->
+    <div class="work-item">
+      <img src="images/12-untitled-30x40.jpeg" alt="Untitled">
+      <div class="work-info">
+        <div class="work-title">Untitled</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 30 × 40 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 3 -->
+    <div class="work-item">
+      <img src="images/02-shut-up-potato.jpg" alt="Shut Up Potato">
+      <div class="work-info">
+        <div class="work-title">Shut Up Potato</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 30 × 80 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 3 -->
+    <div class="work-item">
+      <img src="images/09-large-square.jpg" alt="Untitled">
+      <div class="work-info">
+        <div class="work-title">Untitled</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 100 × 100 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 4 -->
+    <div class="work-item">
+      <img src="images/03-untitled-large.jpg" alt="Untitled (Large)">
+      <div class="work-info">
+        <div class="work-title">Untitled</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 110 × 150 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 5 -->
+    <div class="work-item">
+      <img src="images/10-help-me.jpg" alt="Help Me">
+      <div class="work-info">
+        <div class="work-title">Help Me I / Help Me II</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 20 × 30 cm &amp; 25 × 30 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 6 -->
+    <div class="work-item">
+      <img src="images/06-untitled-portrait.jpg" alt="Untitled (Portrait)">
+      <div class="work-info">
+        <div class="work-title">Untitled</div>
+        <div class="work-details">
+          Oil on board &nbsp;|&nbsp; 30 × 45 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 7 -->
+    <div class="work-item">
+      <img src="images/04-untitled-square.jpg" alt="Untitled (Square)">
+      <div class="work-info">
+        <div class="work-title">Untitled (Square)</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 80 × 80 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+    <!-- Work 8 -->
+    <div class="work-item">
+      <img src="images/08-untitled-small.jpg" alt="Untitled (Small)">
+      <div class="work-info">
+        <div class="work-title">Untitled (Small Study)</div>
+        <div class="work-details">
+          Oil on canvas &nbsp;|&nbsp; 25 × 30 cm &nbsp;|&nbsp; 2024
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════ THE STORY ═══════════════ -->
+<section id="story">
+  <h2>The Story</h2>
+  <div class="story">
+    <p>
+      These paintings were made across 2023 and 2024, during a period of transition and
+      intensive study. I had moved from Changchun — where I completed my BFA at Jilin
+      University — to Hangzhou, where I am now pursuing my MFA at the China Academy of Art.
+      The shift between cities, studios, and institutional cultures unsettled me in ways
+      that turned out to be generative. When familiar structures dissolve, you are left with
+      the raw material: your own emotional life, and the question of what to do with it.
+    </p>
+    <p>
+      Each of these works was painted in a single session, or at most two. I have found
+      that working quickly, almost urgently, is the only way I can outpace my own
+      self-censorship. If I spend too long on a painting, I begin to second-guess every
+      mark, and the image loses the very quality I was chasing — a kind of emotional
+      immediacy that feels alive. So I work fast, and I work alone, usually at night,
+      with music or silence as the only other presence in the room.
+    </p>
+    <p>
+      The subjects vary — interiors, figures, animals, text fragments — but what unites
+      them is a concern with interiority. The interior spaces I paint are rarely literal
+      rooms; they are psychological containers. The figures are not portraits of specific
+      people but embodiments of states: loneliness, defiance, tenderness, bewilderment.
+      Even the paintings that depict cats or everyday objects are, at bottom, explorations
+      of how it feels to be a person in a particular moment.
+    </p>
+    <p>
+      The phrase "Serein Chaleureuse" — the name I paint under — combines the French word
+      for a fine rain falling from an apparently clear sky (<em>serein</em>) with the word for warmth
+      or heartfelt emotion (<em>chaleureuse</em>). This tension between surface clarity and hidden
+      weather is, I think, the territory my work occupies. I am trying to give form to the
+      rain you can't see falling.
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════ BIO ═══════════════ -->
+<section id="bio">
+  <h2>Biography</h2>
+  <div class="bio">
+    <p>
+      Serein Chaleureuse (琦冉, b. 2004) is a Chinese painter whose work bridges
+      Expressionism and Surrealism to explore emotional interiority. She has been
+      painting for eight years, developing a practice centred on improvisation and
+      the immediacy of oil on canvas and board.
+    </p>
+    <p>
+      She received her BFA from the School of Art at Jilin University and is currently
+      pursuing her MFA at the China Academy of Art (CAA) in Hangzhou — one of the
+      country's most prestigious art institutions. Her work ranges from intimate
+      10 × 10 cm studies to large-scale canvases exceeding one metre, consistently
+      employing a warm, layered palette and gestural brushwork to map the terrain
+      of inner experience.
+    </p>
+    <p>
+      Her painting practice draws equal influence from the expressive force of German
+      Expressionism, the psychic landscapes of Surrealism, and the immediacy of
+      contemporary gestural abstraction. She works improvisationally, allowing each
+      canvas to unfold without predetermined outcome — a methodology that prioritises
+      emotional honesty over technical perfection.
+    </p>
+    <div class="details">
+      <strong>Serein Chaleureuse</strong> (琦冉)<br>
+      Born 2004, China<br>
+      BFA, School of Art, Jilin University<br>
+      MFA candidate, China Academy of Art, Hangzhou<br>
+      Lives and works in Hangzhou, China<br><br>
+      <strong>Medium:</strong>&nbsp; Oil on canvas, oil on wood panel<br>
+      <strong>Scale:</strong>&nbsp; 10 × 10 cm to 110 × 150 cm<br>
+      <strong>Education:</strong>&nbsp; 8 years of painting practice
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <p>Serein Chaleureuse &copy; 2025</p>
+  <p>Submission for the .ART Award — <a href="https://award.art" target="_blank">award.art</a></p>
+</footer>
+
+</body>
+</html>
